@@ -1,0 +1,8 @@
+.claude
+AGENTS.md
+CLAUDE.md
+# local artifacts
+.commit_log
+__pycache__/
+*.pyc
+.DS_Store
